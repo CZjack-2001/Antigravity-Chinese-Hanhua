@@ -1,14 +1,14 @@
 <div align="center">
 
-# Antigravity 一键汉化
+# Antigravity汉化工具（反重力汉化）
 
-**Antigravity 更新后又变回英文了？**
+**Google Antigravity 更新后又变回英文？双击一键恢复中文。**
 
-留好这份工具。下次更新，双击「一键汉化」，不用再翻发布页、对版本、找补丁。
+第一次汉化和更新后重新汉化，都用同一个入口。工具自动匹配当前版本的社区汉化补丁，省去手动查版本、找下载的步骤。
 
-[![下载 Windows 版 ZIP](https://img.shields.io/badge/↓_下载_Windows_版-ZIP-087F66?style=for-the-badge)](https://github.com/CZjack-2001/Antigravity-ZH/archive/refs/heads/main.zip)
+[![下载 Windows 版 ZIP](https://img.shields.io/badge/↓_下载_Windows_版-ZIP-087F66?style=for-the-badge)](https://github.com/CZjack-2001/Antigravity-Chinese-Hanhua/archive/refs/heads/main.zip)
 
-[直接下载 ZIP](https://github.com/CZjack-2001/Antigravity-ZH/archive/refs/heads/main.zip) · [报告问题](https://github.com/CZjack-2001/Antigravity-ZH/issues/new) · [查看社区适配版本](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/releases)
+[直接下载 ZIP](https://github.com/CZjack-2001/Antigravity-Chinese-Hanhua/archive/refs/heads/main.zip) · [报告问题](https://github.com/CZjack-2001/Antigravity-Chinese-Hanhua/issues/new) · [查看社区适配版本](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/releases)
 
 Windows 桌面版 · 免装 Node.js · 不驻留后台 · 可还原英文
 
