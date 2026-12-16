@@ -2,6 +2,8 @@
 
 # Antigravity汉化工具（反重力汉化）
 
+<img src="docs/images/advantages.svg" width="310" alt="体积小 · 操作简 · 恢复快" />
+
 **Google Antigravity 更新后又变回英文？双击一键恢复中文。**
 
 第一次汉化和更新后重新汉化，都用同一个入口。工具自动匹配当前版本的社区汉化补丁，省去手动查版本、找下载的步骤。
